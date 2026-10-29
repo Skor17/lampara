@@ -1,0 +1,28 @@
+FUENTES CORNORANT GARAMOND (REQUERIDAS)
+========================================
+
+Este proyecto carga 3 TTF de Cormorant Garamond (licencia OFL, Google Fonts)
+en assets/fonts/ con EXACTAMENTE estos nombres (ver src/theme/tipografia.ts):
+
+  - CormorantGaramond-Regular.ttf   (400)
+  - CormorantGaramond-SemiBold.ttf  (600)
+  - CormorantGaramond-Italic.ttf    (500i)
+
+Comandos (requieren red; no disponibles en este entorno):
+
+  cd assets/fonts
+  curl -L -o CormorantGaramond-Regular.ttf  https://fonts.google.com/download?family=Cormorant%20Garamond
+  # o descargando el ZIP de Google Fonts y renombrando los TTF individuales:
+  #   CormorantGaramond-Regular.ttf / CormorantGaramond-SemiBold.ttf / CormorantGaramond-Italic.ttf
+
+Alternativa: instalar el paquete `expo-google-fonts` (ya listado en package.json)
+y usar sus imports tipados en app/_layout.tsx.
+
+NOTA DE ESTADO (prototipo): este entorno no tenía red, así que los 3 TTF que
+hay en esta carpeta son un PLACEHOLDER (Georgia, TTF de Windows) con los
+nombres esperados, para que `expo-font` cargue y la app no caiga a fallback en
+el primer arranque. Sustitúyelos por los TTF reales de Cormorant Garamond
+(OFL) con los mismos nombres para la tipografía definitiva.
+
+Los 3 fondos del composer (assets/fondos/*.jpg, 900x1200) SÍ fueron generados
+localmente con scripts/generar_fondos.py (Pillow + numpy).

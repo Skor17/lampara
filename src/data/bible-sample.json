@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "version": {
+    "id": "rvr1960",
+    "nombre": "Reina-Valera 1960",
+    "abreviatura": "RVR1960",
+    "esPublico": true
+  },
+  "capitulos": [
+    {
+      "libroId": "genesis",
+      "capitulo": 1,
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "En el principio crió Dios los cielos y la tierra.",
+          "parrafoId": "genesis-1-a",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 33, "versiculo": 9 },
+            { "libroId": "juan", "capitulo": 1, "versiculo": 3 },
+            { "libroId": "hebreos", "capitulo": 11, "versiculo": 3 }
+          ]
+        },
+        {
+          "n": 2,
+          "texto": "Y la tierra estaba sin orden y vacía, y las tinieblas estaban sobre la faz del abismo, y el Espíritu de Dios se movía sobre la faz de las aguas.",
+          "parrafoId": "genesis-1-a",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 104, "versiculo": 30 },
+            { "libroId": "jeremias", "capitulo": 4, "versiculo": 23 }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "Y dijo Dios: Sea la luz; y fué la luz.",
+          "parrafoId": "genesis-1-b",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 33, "versiculo": 9 },
+            { "libroId": "2-corintios", "capitulo": 4, "versiculo": 6 },
+            { "libroId": "salmo", "capitulo": 104, "versiculo": 3 }
+          ]
+        },
+        {
+          "n": 4,
+          "texto": "Y vió Dios que la luz era buena; y separó Dios la luz de las tinieblas.",
+          "parrafoId": "genesis-1-b",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 104, "versiculo": 19 },
+            { "libroId": "juan", "capitulo": 1, "versiculo": 5 }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "Y llamó Dios a la luz Día, y a las tinieblas llamó Noche. Y fué la tarde y la mañana un día.",
+          "parrafoId": "genesis-1-b",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 74, "versiculo": 16 },
+            { "libroId": "salmo", "capitulo": 104, "versiculo": 19 }
+          ]
+        },
+        {
+          "n": 6,
+          "texto": "Y dijo Dios: Sea una expansión en medio de las aguas, y separe las aguas de las aguas.",
+          "parrafoId": "genesis-1-c",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 148, "versiculo": 4 },
+            { "libroId": "salmo", "capitulo": 104, "versiculo": 14 }
+          ]
+        },
+        {
+          "n": 7,
+          "texto": "Y hizo Dios la expansión, y separó las aguas que estaban debajo de la expansión, de las aguas que estaban sobre la expansión. Y así fué.",
+          "parrafoId": "genesis-1-c",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 148, "versiculo": 4 },
+            { "libroId": "isaias", "capitulo": 40, "versiculo": 7 }
+          ]
+        },
+        {
+          "n": 8,
+          "texto": "Y llamó Dios a la expansión Cielos. Y fué la tarde y la mañana un segundo día.",
+          "parrafoId": "genesis-1-c",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 104, "versiculo": 14 },
+            { "libroId": "mateo", "capitulo": 24, "versiculo": 35 }
+          ]
+        },
+        {
+          "n": 9,
+          "texto": "Y dijo Dios: Se junten las aguas que están debajo de los cielos en un lugar, y aparezca lo seco. Y así fué.",
+          "parrafoId": "genesis-1-d",
+          "refCruzadas": [
+            { "libroId": "jeremias", "capitulo": 5, "versiculo": 3 },
+            { "libroId": "salmo", "capitulo": 24, "versiculo": 2 }
+          ]
+        },
+        {
+          "n": 10,
+          "texto": "Y llamó Dios a lo seco Tierra, y a la reunión de las aguas llamó Mares. Y vió Dios que era bueno.",
+          "parrafoId": "genesis-1-d",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 24, "versiculo": 2 },
+            { "libroId": "exodo", "capitulo": 14, "versiculo": 21 }
+          ]
+        }
+      ]
+    },
+    {
+      "libroId": "salmo",
+      "capitulo": 23,
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "Jehová es mi pastor; nada me faltará.",
+          "parrafoId": "salmo-23-a",
+          "refCruzadas": [
+            { "libroId": "juan", "capitulo": 10, "versiculo": 11 },
+            { "libroId": "isaias", "capitulo": 40, "versiculo": 11 },
+            { "libroId": "salmo", "capitulo": 119, "versiculo": 105 }
+          ]
+        },
+        {
+          "n": 2,
+          "texto": "En lugares de delicados pastos me hará acostar; A aguas de reposo me llevará.",
+          "parrafoId": "salmo-23-a",
+          "refCruzadas": [
+            { "libroId": "isaias", "capitulo": 55, "versiculo": 12 },
+            { "libroId": "miqueas", "capitulo": 4, "versiculo": 4 }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "También restaurará mi alma; Me guiará por sendas de justicia por amor de su nombre.",
+          "parrafoId": "salmo-23-a",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 119, "versiculo": 135 },
+            { "libroId": "isaias", "capitulo": 26, "versiculo": 3 },
+            { "libroId": "2-corintios", "capitulo": 3, "versiculo": 17 }
+          ]
+        },
+        {
+          "n": 4,
+          "texto": "Aun cuando anduviere por valle de sombra de muerte, No temeré mal alguno, porque tú estarás conmigo; Tu vara y tu cayado me infundirán aliento.",
+          "parrafoId": "salmo-23-b",
+          "refCruzadas": [
+            { "libroId": "isaias", "capitulo": 43, "versiculo": 2 },
+            { "libroId": "deuteronomio", "capitulo": 31, "versiculo": 6 },
+            { "libroId": "filipenses", "capitulo": 4, "versiculo": 13 }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "Me prepararás mesa delante de mis enemigos; Ungirás mi cabeza con aceite; Mi copa está rebosando.",
+          "parrafoId": "salmo-23-c",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 116, "versiculo": 13 },
+            { "libroId": "mateo", "capitulo": 26, "versiculo": 63 }
+          ]
+        },
+        {
+          "n": 6,
+          "texto": "Ciertamente el bien y la misericordia me seguirán Todos los días de mi vida; Y en la casa de Jehová moraré Por largos días.",
+          "parrafoId": "salmo-23-c",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 23, "versiculo": 1 },
+            { "libroId": "salmo", "capitulo": 16, "versiculo": 11 },
+            { "libroId": "eclesiates", "capitulo": 9, "versiculo": 7 }
+          ]
+        }
+      ]
+    },
+    {
+      "libroId": "proverbios",
+      "capitulo": 3,
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "Hijo mío, no te olvides mi enseñanza, Y tu corazón guarde mis mandamientos;",
+          "parrafoId": "proverbios-3-a",
+          "refCruzadas": [
+            { "libroId": "deuteronomio", "capitulo": 6, "versiculo": 6 },
+            { "libroId": "salmo", "capitulo": 119, "versiculo": 11 }
+          ]
+        },
+        {
+          "n": 2,
+          "texto": "Porque alargarán los días a ti, Y los años de tu vida.",
+          "parrafoId": "proverbios-3-a",
+          "refCruzadas": [
+            { "libroId": "deuteronomio", "capitulo": 4, "versiculo": 40 },
+            { "libroId": "salmo", "capitulo": 128, "versiculo": 2 }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "No te falte la misericordia ni la verdad; Atájalas al cuello; Escríbelas en la tabla de tu corazón.",
+          "parrafoId": "proverbios-3-a",
+          "refCruzadas": [
+            { "libroId": "jeremias", "capitulo": 31, "versiculo": 33 },
+            { "libroId": "efesios", "capitulo": 4, "versiculo": 24 }
+          ]
+        },
+        {
+          "n": 4,
+          "texto": "Y hallarás favor y buen juicio En la vista de Jehová y del hombre.",
+          "parrafoId": "proverbios-3-b",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 107, "versiculo": 6 },
+            { "libroId": "romanos", "capitulo": 2, "versiculo": 29 }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "Confía en Jehová con todo tu corazón, Y no te apoyes en tu propia prudencia.",
+          "parrafoId": "proverbios-3-b",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 37, "versiculo": 5 },
+            { "libroId": "salmo", "capitulo": 147, "versiculo": 10 },
+            { "libroId": "santiago", "capitulo": 1, "versiculo": 5 }
+          ]
+        },
+        {
+          "n": 6,
+          "texto": "Récognoscele en todos tus caminos, Y él enderezará tus veredas.",
+          "parrafoId": "proverbios-3-b",
+          "refCruzadas": [
+            { "libroId": "deuteronomio", "capitulo": 28, "versiculo": 9 },
+            { "libroId": "salmo", "capitulo": 32, "versiculo": 8 }
+          ]
+        },
+        {
+          "n": 7,
+          "texto": "No seas sabio en tu propia vista; Teme a Jehová y apártate del mal.",
+          "parrafoId": "proverbios-3-c",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 90, "versiculo": 12 },
+            { "libroId": "isaias", "capitulo": 66, "versiculo": 2 }
+          ]
+        },
+        {
+          "n": 8,
+          "texto": "Sanidad será para tu carne, Y refresco para tus huesos.",
+          "parrafoId": "proverbios-3-c",
+          "refCruzadas": [
+            { "libroId": "isaias", "capitulo": 30, "versiculo": 26 },
+            { "libroId": "3-juan", "capitulo": 1, "versiculo": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "libroId": "juan",
+      "capitulo": 1,
+      "versiculos": [
+        {
+          "n": 1,
+          "texto": "En el principio era el Verbo, y el Verbo era con Dios, y el Verbo era Dios.",
+          "parrafoId": "juan-1-a",
+          "refCruzadas": [
+            { "libroId": "genesis", "capitulo": 1, "versiculo": 1 },
+            { "libroId": "isaias", "capitulo": 6, "versiculo": 3 },
+            { "libroId": "colosenses", "capitulo": 1, "versiculo": 17 }
+          ]
+        },
+        {
+          "n": 2,
+          "texto": "Este era en el principio con Dios.",
+          "parrafoId": "juan-1-a",
+          "refCruzadas": [
+            { "libroId": "hebreos", "capitulo": 1, "versiculo": 2 },
+            { "libroId": "colosenses", "capitulo": 1, "versiculo": 15 }
+          ]
+        },
+        {
+          "n": 3,
+          "texto": "Todas las cosas por él fueron hechas, y sin él nada de lo que ha sido hecho fué hecho.",
+          "parrafoId": "juan-1-a",
+          "refCruzadas": [
+            { "libroId": "genesis", "capitulo": 1, "versiculo": 1 },
+            { "libroId": "hebreos", "capitulo": 11, "versiculo": 3 },
+            { "libroId": "colosenses", "capitulo": 1, "versiculo": 16 }
+          ]
+        },
+        {
+          "n": 4,
+          "texto": "En él estaba la vida, y la vida era la luz de los hombres.",
+          "parrafoId": "juan-1-b",
+          "refCruzadas": [
+            { "libroId": "salmo", "capitulo": 36, "versiculo": 9 },
+            { "libroId": "efesios", "capitulo": 4, "versiculo": 18 },
+            { "libroId": "1-juan", "capitulo": 1, "versiculo": 2 }
+          ]
+        },
+        {
+          "n": 5,
+          "texto": "La luz en las tinieblas brilla, y las tinieblas no comprehendieron.",
+          "parrafoId": "juan-1-b",
+          "refCruzadas": [
+            { "libroId": "genesis", "capitulo": 1, "versiculo": 5 },
+            { "libroId": "2-corintios", "capitulo": 4, "versiculo": 6 },
+            { "libroId": "isaias", "capitulo": 9, "versiculo": 2 }
+          ]
+        },
+        {
+          "n": 6,
+          "texto": "Hubo un hombre enviado de Dios, cuyo nombre era Juan,",
+          "parrafoId": "juan-1-c",
+          "refCruzadas": [
+            { "libroId": "isaias", "capitulo": 40, "versiculo": 3 },
+            { "libroId": "mateo", "capitulo": 3, "versiculo": 3 }
+          ]
+        },
+        {
+          "n": 7,
+          "texto": "el cual vino para testimonio, para que testimonase de la luz, para que todos creyesen por medio de él.",
+          "parrafoId": "juan-1-c",
+          "refCruzadas": [
+            { "libroId": "hechos", "capitulo": 1, "versiculo": 8 },
+            { "libroId": "marc", "capitulo": 1, "versiculo": 4 }
+          ]
+        },
+        {
+          "n": 8,
+          "texto": "no era él la luz, sino para que testimonase de la luz.",
+          "parrafoId": "juan-1-c",
+          "refCruzadas": [
+            { "libroId": "marc", "capitulo": 1, "versiculo": 7 },
+            { "libroId": "lucas", "capitulo": 3, "versiculo": 21 }
+          ]
+        },
+        {
+          "n": 9,
+          "texto": "Era la luz verdadera, que alumbra a todo hombre.",
+          "parrafoId": "juan-1-d",
+          "refCruzadas": [
+            { "libroId": "mateo", "capitulo": 5, "versiculo": 14 },
+            { "libroId": "hechos", "capitulo": 13, "versiculo": 47 },
+            { "libroId": "1-juan", "capitulo": 1, "versiculo": 5 }
+          ]
+        },
+        {
+          "n": 10,
+          "texto": "En el mundo estaba, y el mundo por él fué hecho, y el mundo no le conoció.",
+          "parrafoId": "juan-1-d",
+          "refCruzadas": [
+            { "libroId": "romanos", "capitulo": 1, "versiculo": 21 },
+            { "libroId": "hebreos", "capitulo": 2, "versiculo": 9 }
+          ]
+        },
+        {
+          "n": 11,
+          "texto": "A lo suyo vino, y los suyos no le recibieron.",
+          "parrafoId": "juan-1-e",
+          "refCruzadas": [
+            { "libroId": "romanos", "capitulo": 10, "versiculo": 21 },
+            { "libroId": "isaias", "capitulo": 6, "versiculo": 10 }
+          ]
+        },
+        {
+          "n": 12,
+          "texto": "Mas a todos los que le recibieron, a los que creen en su nombre, les dio potestad de ser hechos hijos de Dios,",
+          "parrafoId": "juan-1-e",
+          "refCruzadas": [
+            { "libroId": "galatas", "capitulo": 3, "versiculo": 26 },
+            { "libroId": "romanos", "capitulo": 9, "versiculo": 8 },
+            { "libroId": "1-juan", "capitulo": 3, "versiculo": 1 }
+          ]
+        },
+        {
+          "n": 13,
+          "texto": "los cuales no son engendrados de sangre, ni de voluntad de carne, ni de voluntad de varón, sino de Dios.",
+          "parrafoId": "juan-1-e",
+          "refCruzadas": [
+            { "libroId": "jeremias", "capitulo": 1, "versiculo": 5 },
+            { "libroId": "efesios", "capitulo": 2, "versiculo": 10 }
+          ]
+        },
+        {
+          "n": 14,
+          "texto": "Y el Verbo se hizo carne, y tabernaculó en medio de nosotros, y vimos su gloria, gloria como unigénito del Padre, lleno de gracia y de verdad.",
+          "parrafoId": "juan-1-f",
+          "refCruzadas": [
+            { "libroId": "filipenses", "capitulo": 2, "versiculo": 6 },
+            { "libroId": "hebreos", "capitulo": 1, "versiculo": 3 },
+            { "libroId": "2-corintios", "capitulo": 8, "versiculo": 9 }
+          ]
+        }
+      ]
+    },
+    {
+      "libroId": "juan",
+      "capitulo": 3,
+      "versiculos": [
+        {
+          "n": 16,
+          "texto": "Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.",
+          "parrafoId": "juan-3-a",
+          "refCruzadas": [
+            { "libroId": "romanos", "capitulo": 5, "versiculo": 8 },
+            { "libroId": "juan", "capitulo": 1, "versiculo": 29 },
+            { "libroId": "romanos", "capitulo": 6, "versiculo": 23 },
+            { "libroId": "1-juan", "capitulo": 4, "versiculo": 9 }
+          ]
+        },
+        {
+          "n": 17,
+          "texto": "Porque no envió Dios a su Hijo al mundo para condenar al mundo, mas para que el mundo fué salvo por él.",
+          "parrafoId": "juan-3-a",
+          "refCruzadas": [
+            { "libroId": "2-pedro", "capitulo": 3, "versiculo": 9 },
+            { "libroId": "romanos", "capitulo": 10, "versiculo": 4 }
+          ]
+        },
+        {
+          "n": 18,
+          "texto": "El que cree en él, no es condenado; mas el que no cree, ya ha sido condenado, porque no ha creído en el nombre del unigénito Hijo de Dios.",
+          "parrafoId": "juan-3-b",
+          "refCruzadas": [
+            { "libroId": "hebreos", "capitulo": 10, "versiculo": 29 },
+            { "libroId": "santiago", "capitulo": 2, "versiculo": 19 }
+          ]
+        },
+        {
+          "n": 19,
+          "texto": "Y esta es la condenación: que la luz vino al mundo, y los hombres amaron mas las tinieblas que la luz, porque sus obras eran malas.",
+          "parrafoId": "juan-3-b",
+          "refCruzadas": [
+            { "libroId": "juan", "capitulo": 1, "versiculo": 5 },
+            { "libroId": "romanos", "capitulo": 2, "versiculo": 17 }
+          ]
+        },
+        {
+          "n": 20,
+          "texto": "Porque todo aquel que hace lo malo, aborrece la luz y no viene a la luz, para que no sean reprochadas sus obras;",
+          "parrafoId": "juan-3-b",
+          "refCruzadas": [
+            { "libroId": "mateo", "capitulo": 6, "versiculo": 22 },
+            { "libroId": "1-juan", "capitulo": 1, "versiculo": 7 }
+          ]
+        },
+        {
+          "n": 21,
+          "texto": "mas el que hace la verdad viene a la luz, para que sea manifestado que sus obras son hechas en Dios.",
+          "parrafoId": "juan-3-c",
+          "refCruzadas": [
+            { "libroId": "juan", "capitulo": 7, "versiculo": 28 },
+            { "libroId": "2-corintios", "capitulo": 8, "versiculo": 18 }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+[
+  {
+    "id": "desc-va-001",
+    "tipo": "verso-aleatorio",
+    "titulo": "Un versículo para hoy",
+    "contenido": "«Jehová es mi pastor; nada me faltará.» Un solo versículo puede ordenar toda una jornada: antes de revisar el teléfono, respira y recuerda quién te cuida. Medita este versículo durante un minuto, sin apuro, y pregúntale a tu Pastor qué es lo que más necesitas de Él hoy.",
+    "versoReferencia": { "libroId": "salmo", "capitulo": 23, "versiculo": 1 }
+  },
+  {
+    "id": "desc-va-002",
+    "tipo": "verso-aleatorio",
+    "titulo": "El evangelio en un versículo",
+    "contenido": "«Porque de tal manera amó Dios al mundo, que ha dado a su Hijo unigénito, para que todo aquel que en él cree, no se pierda, mas tenga vida eterna.» Muchos llaman a Juan 3:16 «la Biblia en miniatura»: contiene el origen del amor, el precio pagado, la condición y la promesa. Léelo en voz alta y deja que cada cláusula hable por sí sola.",
+    "versoReferencia": { "libroId": "juan", "capitulo": 3, "versiculo": 16 }
+  },
+  {
+    "id": "desc-hist-001",
+    "tipo": "contexto-historico",
+    "titulo": "¿Quién era David, el pastor de rey?",
+    "contenido": "Antes de la corona, David fue pastor de ovejas en Belén (1 Samuel 16:11). Israel era una sociedad pastoril: el rebaño era la economía y la metáfora de la nación. Cuando el salmista dice «Jehová es mi pastor», no usa una imagen poética exótica: usa su propio oficio. Los reyes de Israel eran llamados pastores del pueblo, así que comparar a Dios con un pastor era afirmar que Él gobierna con cuidado personal, no con distancia palaciega."
+  },
+  {
+    "id": "desc-hist-002",
+    "tipo": "contexto-historico",
+    "titulo": "Nicodemo: un líder del pueblo que vino de noche",
+    "contenido": "Nicodemo era «príncipe de los judíos», miembro del Sinédrio (Juan 3:1). Venía de noche por doble motivo: la luz escaseaba en la jornada judía, y su posición lo exponía. Un doctor de la ley reconociendo la necesidad de «nacer de nuevo» muestra que el conocimiento religioso no reemplaza el encuentro con Cristo. La conversación termina sin que Juan revele su conversión, pero Nicodemo reaparece defendiendo a Jesús (7:51) y presente en su sepultura (19:39)."
+  },
+  {
+    "id": "desc-hist-003",
+    "tipo": "contexto-historico",
+    "titulo": "Génesis 1 contra los mitos de Babilonia",
+    "contenido": "En Babilonia, la creación era una guerra: Marduk mataba a Tiamat y formaba el mundo de su cuerpo. En Egipto, los dioses se reproducían y sufrían. Génesis 1 responde con calma: un solo Dios, sin rival, crea por una palabra. No hay violencia, no hay caos vencido, no hay dioses que compiten. La estructura de siete días con el sábado como cumbre es una declaración teológica: el Dios de Israel ordena el tiempo mismo."
+  },
+  {
+    "id": "desc-hist-004",
+    "tipo": "contexto-historico",
+    "titulo": "¿Por qué Juan empieza con «En el principio»?",
+    "contenido": "«En el principio era el Verbo» (Juan 1:1) es un eco deliberado de «En el principio creó Dios» (Génesis 1:1, «bereshit» en hebreo). Juan escribe hacia el 90 d. C. en Éfeso, cuando ya circulan enseñanzas que separan a Jesús de los orígenes. Su prólogo declara: el Creador del Génesis y el Cristo de la cruz son la misma Persona. Todo el Antiguo Testamento queda así leído bajo la luz de la Encarnación."
+  },
+  {
+    "id": "desc-cult-001",
+    "tipo": "cultura",
+    "titulo": "¿Qué era un «arenga» en la Roma del siglo I?",
+    "contenido": "Los rabinos enseñaban en las sinagogas con discursos llamados arengas: exhortaciones que mezclaban Torá, sabiduría y aplicación práctica. Cuando Pablo sube a la Acrópolis de Atenas (Hechos 17:22), el texto lo describe con lenguaje de arenga: un discurso público ante un auditorio mixto. Entender la arenga ayuda a leer a Pablo no como filósofo abstracto, sino como orador que adapta su mensaje al oído de cada ciudad."
+  },
+  {
+    "id": "desc-cult-002",
+    "tipo": "cultura",
+    "titulo": "El aceite ungía la cabeza: ¿por qué importa?",
+    "contenido": "En el Salmo 23:5, «ungirás mi cabeza con aceite» no es una imagen decorativa. El aceite era caro, medicinal y ceremonial: ungía a sacerdotes, reyes y enfermos. Una cabeza ungida marcaba a la persona como elegida y honrada. En la cultura del honra y vergüenza, que tu Pastor te ungiera «delante de mis enemigos» era una señal pública de favor: no te avergüenza estar en mis manos."
+  },
+  {
+    "id": "desc-cult-003",
+    "tipo": "cultura",
+    "titulo": "El «Valle de sombra de muerte»: geografía hebrea",
+    "contenido": "Los valles profundos de Palestina, como el Quezión, proyectaban sombras largas por las noches y atraían a los depredadores. Para un pastor, cruzar un valle en penumbra era el momento de mayor riesgo del rebaño. El salmista no niega el valle: lo nombra. En la cultura hebreá, nombrar la sombra no es pesimismo; es reconocer el terreno para confiar más en el Pastor que camina dentro de la sombra contigo."
+  },
+  {
+    "id": "desc-dato-001",
+    "tipo": "dato-curioso",
+    "titulo": "«Bereshit»: el título oculto de la Torá",
+    "contenido": "Los rollos del Pentateuco solían empezar por Génesis 50:28 y terminar por Génesis 1:1. Por eso el primer verso —«En el principio» (bereshit)— funcionaba como título del libro, y la Torá entera era conocida entre los judíos como «Bereshit». El principio es, literalmente, el nombre de la historia."
+  },
+  {
+    "id": "desc-dato-002",
+    "tipo": "dato-curioso",
+    "titulo": "El «Logos» que la filosofía no esperaba",
+    "contenido": "En la filosofía griega, el «Logos» era un principio impersonal: la razón que ordenaba el cosmos. Cuando Juan escribe «el Verbo se hizo carne» (1:14), ese mismo término se vuelve una Persona con nombre. La filosofía griega tenía la palabra pero no el contenido: para Juan, el orden del universo tiene rostro, y ese rostro es Jesús."
+  },
+  {
+    "id": "desc-dato-003",
+    "tipo": "dato-curioso",
+    "titulo": "«Monogenēs»: único de su género",
+    "contenido": "El griego de Juan 3:16 usa «monogenēs» para el Hijo, que significa «único de su clase» o «unigénito». No es un título de nacimiento biológico: enfatiza singularidad. Dios no dio un ángel, una voz ni una revelación: dio al único Hijo. Esa palabra convierte el versículo en una declaración de precio, no solo de amor."
+  }
+]

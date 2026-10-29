@@ -1,0 +1,271 @@
+[
+  {
+    "id": "genesis_1_1",
+    "referencia": { "libroId": "genesis", "capitulo": 1, "versiculo": 1 },
+    "estudioProfundo": {
+      "contextoHistorico": "Génesis abre la Biblia con la cosmogonía hebraica, compuesta probablemente entre los siglos X y VI a. C., en contraste deliberado con los mitos de creación de Babilonia (Enuma Elish) y Egipto. A diferencia de aquellos, donde los dioses luchan, sufren y se reproducen, aquí un solo Dios crea con una palabra, sin rival, sin esfuerzo y sin materia preexistente. La frase «en el principio» (bereshit) era ya un encabezado copista: el rollo de Génesis solía abrirse con el verso 27 del capítulo 50 y continuar hasta el principio, de modo que esta frase funcionaba como título del libro.",
+      "significado": "El versículo establece tres verdades fundamentales: Dios existe y es el creador («crió»/bara, verbo reservado en toda la Biblia a Dios solo); su obra abarca el cosmos entero («los cielos y la tierra», expresión que significa «todo lo que existe»); y su acción fue libre y deliberada. La creación «en el principio» precede a toda la historia de Israel: antes de la ley, el pacto o la nación, está el Creador. Todo lo que la Escritura dirá después descansa sobre esta afirmación.",
+      "aplicacion": "Si Dios creó y sostiene todo lo que existe, ninguna parte de tu vida queda fuera de su atención. Puedes traerle lo cósmico y lo doméstico por igual: el trabajo, la familia, el miedo, la alegría. Reconocer que el mundo no es producto del azar —sino de un Creador personal— ordena la manera en que oras, decides y esperas."
+    },
+    "idiomaOriginal": {
+      "lenguaje": "hebreo",
+      "fraseOriginal": "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ",
+      "transliteracionFrase": "bereshit bara elohim et hashamayim ve-et ha'aretz",
+      "palabras": [
+        {
+          "palabraOriginal": "בְּרֵאשִׁית",
+          "transliteracion": "bereshit",
+          "transliteracionIPA": "bə.ʁeː.ˈʃiːt",
+          "definicion": "«En el principio», «en el comienzo». Sustantivo con preposición beth: primer momento de la existencia.",
+          "usoEnElTexto": "Ancla temporal de toda la narración: lo que sigue brota de este instante inicial.",
+          "fueroStrong": "H7225"
+        },
+        {
+          "palabraOriginal": "בָּרָא",
+          "transliteracion": "bara",
+          "transliteracionIPA": "ba.ˈʁaː",
+          "definicion": "«Crear, formar» (qal perfecto 3ª masc. sing.). En la Biblia solo Dios es su sujeto directo: creación ex nihilo.",
+          "usoEnElTexto": "El verbo que define a Dios como Creador: no modela materia previa, da existencia.",
+          "fueroStrong": "H1254"
+        },
+        {
+          "palabraOriginal": "אֱלֹהִים",
+          "transliteracion": "elohim",
+          "transliteracionIPA": "eː.ˈloː.hiːm",
+          "definicion": "«Dios, dioses». Forma plural con verbo singular: el «plural de majestad» en el Dios único.",
+          "usoEnElTexto": "Sujeto de la creación: el Dios de Israel es el Creador de los cielos y la tierra.",
+          "fueroStrong": "H430"
+        },
+        {
+          "palabraOriginal": "עוֹלָם",
+          "transliteracion": "olam",
+          "transliteracionIPA": "ʔoː.ˈlam",
+          "definicion": "«Perpetuidad, eternidad». Aquí subyace en la idea de principio: el tiempo empieza bajo un Dios que es.",
+          "usoEnElTexto": "El «principio» apunta al horizonte de toda la eternidad que Dios gobierna.",
+          "fueroStrong": "H5769"
+        }
+      ]
+    },
+    "explicacionSencilla": "Todo empezó por Dios. Antes de que existiera cualquier cosa, estaba Él. Con una sola palabra —«sea»— hizo el cielo y la tierra, es decir, todo lo que ves y no ves. No necesitó ayuda ni materia: creó de la nada. Es el versículo donde toda la historia del mundo encuentra su punto de partida.",
+    "relacionados": [
+      { "libroId": "salmo", "capitulo": 33, "versiculo": 6 },
+      { "libroId": "juan", "capitulo": 1, "versiculo": 3 },
+      { "libroId": "hebreos", "capitulo": 11, "versiculo": 3 },
+      { "libroId": "colosenses", "capitulo": 1, "versiculo": 16 },
+      { "libroId": "isaias", "capitulo": 48, "versiculo": 13 }
+    ],
+    "actualizadoEn": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "salmo_23_1",
+    "referencia": { "libroId": "salmo", "capitulo": 23, "versiculo": 1 },
+    "estudioProfundo": {
+      "contextoHistorico": "El Salmo 23 es el salmo más conocido del Antiguo Testamento, atribuido a David, quien fue pastor antes que rey (1 Samuel 16:11). Israel era una sociedad pastoril: la imagen del rebaño y del apacento era cotidiana y profundamente emocional. Los reyes de Israel eran llamados «pastores» del pueblo (Jeremías 23:1-4); comparar a Jehová con un pastor era, por tanto, afirmar que Él gobierna con la misma intimidad y cuidado que un pastor de rebaño en el desierto.",
+      "significado": "«Jehová es mi pastor» es una declaración de pertenencia: el rey Dios no es un dueño distante, es el cuidador personal. «Nada me faltará» no promete ausencia de carencias materiales, sino seguridad: si el pastor provee, la necesidad decisiva —su presencia— queda cubierta. Es el fundamento sobre el que se construye todo el salmo: descanso, restauración, protección, banquete y permanencia en la casa de Jehová.",
+      "aplicacion": "Empieza cada día nombrando quién cuida de ti: no tus circunstancias, sino Jehová. Cuando la provisión se vuelve incierta, recuerda que «nada me faltará» depende de quién va delante de ti, no de cuánto tienes delante de ti. Confía las cuentas, los miedos y los planes a tu Pastor, y deja que su vara y su cayado te den aliento."
+    },
+    "idiomaOriginal": {
+      "lenguaje": "hebreo",
+      "fraseOriginal": "יְהוָה רֹעִי לֹא אֶחְסָר",
+      "transliteracionFrase": "adonai ro'i, lo ejsar",
+      "palabras": [
+        {
+          "palabraOriginal": "יְהוָה",
+          "transliteracion": "Yehovah",
+          "transliteracionIPA": "jeː.ˈhuː.ʔa",
+          "definicion": "Tetragramaton (YHWH): el nombre personal y sagrado de Dios, «Yo soy quien soy» (Éxodo 3:14).",
+          "usoEnElTexto": "El salmo comienza con el nombre más íntimo de Dios: no un genérico «Dios», sino el Señor del pacto.",
+          "fueroStrong": "H3068"
+        },
+        {
+          "palabraOriginal": "רֹעִי",
+          "transliteracion": "ro'i",
+          "transliteracionIPA": "ʁo.ˈʔiː",
+          "definicion": "«Mi pastor». Del verbo ra'a, «apacentar, pastorear»: cuidar, proveer, guiar, proteger.",
+          "usoEnElTexto": "La metáfora central del salmo: Jehová cumple el oficio de pastor con la persona.",
+          "fueroStrong": "H7462"
+        },
+        {
+          "palabraOriginal": "חָסֶר",
+          "transliteracion": "chaser",
+          "transliteracionIPA": "xa.ˈseːɾ",
+          "definicion": "«Faltar, carecer, estar vacío». Negado aquí: «no careceré».",
+          "usoEnElTexto": "La promesa de provisión total: bajo este pastor no hay vacío definitivo.",
+          "fueroStrong": "H2637"
+        }
+      ]
+    },
+    "explicacionSencilla": "Dios es tu pastor: te cuida, te guía y te da todo lo que de verdad necesitas. Como David supo bien lo que es cuidar un rebaño, describe a Dios con imágenes que todo pastor entiende: pastos verdes, aguas tranquilas, vara que defiende. El versículo no dice que no habrá problemas; dice que con este pastor nada esencial te falta.",
+    "relacionados": [
+      { "libroId": "isaias", "capitulo": 40, "versiculo": 11 },
+      { "libroId": "juan", "capitulo": 10, "versiculo": 11 },
+      { "libroId": "jeremias", "capitulo": 23, "versiculo": 4 },
+      { "libroId": "salmo", "capitulo": 119, "versiculo": 103 },
+      { "libroId": "deuteronomio", "capitulo": 31, "versiculo": 6 }
+    ],
+    "actualizadoEn": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "proverbios_3_5",
+    "referencia": { "libroId": "proverbios", "capitulo": 3, "versiculo": 5 },
+    "estudioProfundo": {
+      "contextoHistorico": "Proverbios 3 es el corazón de la enseñanza paterna del libro: un padre transmite a su hijo el resumen de la sabiduría. La «prudencia» (o «entendimiento») de la que habla el versículo 5 no es la inteligencia en general —el texto no la condena—, sino la confianza autónoma: el cálculo propio que se sostiene sin Dios. En la cultura del Proverbios, la sabiduría era reverencia práctica; el sabio era el que temía a Jehová (1:7).",
+      "significado": "«Confía en Jehová con todo tu corazón» es confianza total y personal: «todo» (kol) y «corazón» (levav, sede de voluntad e inteligencia) dejan poco espacio a medias. «No te apoyes en tu propia prudencia» prohíbe el bastón de la autosuficiencia. La lógica es simple: quien se apoya en dos puntos (Dios y sí mismo) se parte; quien se apoya en uno solo —Dios— camina sobre suelo firme. El versículo 6 completa: reconoce a Dios «en todos tus caminos» y Él endereza las veredas.",
+      "aplicacion": "Revisa dónde pones, en la práctica, el peso de tus decisiones: en tu plan, tu experiencia, tu dinero o en Jehová. La confianza total no es ausencia de prudencia humana (planificar, pedir consejo); es la convicción de que el resultado final no está en tu bastón. Antes de decidir, pregunta: ¿estoy apoyándome primero en Dios o en mí?"
+    },
+    "idiomaOriginal": {
+      "lenguaje": "hebreo",
+      "fraseOriginal": "בְּטַח־בּוֹ מְאֹד וְאַל־תִּתְכוֹנֵן בִּשְׂכָפֶכָה",
+      "transliteracionFrase": "betaj bo me'od ve'al tiktogen bisjekapeja",
+      "palabras": [
+        {
+          "palabraOriginal": "בְּטָחוֹן",
+          "transliteracion": "betajon",
+          "transliteracionIPA": "be.taːˈʁoːn",
+          "definicion": "«Confianza, seguridad». Del verbo betaj, «confiar, apoyarse» (formación nominal del verbo del versículo).",
+          "usoEnElTexto": "El versículo enraíza la seguridad total del creyente en Dios, no en sí mismo.",
+          "fueroStrong": "H983"
+        },
+        {
+          "palabraOriginal": "יְהוָה",
+          "transliteracion": "Yehovah",
+          "transliteracionIPA": "jeː.ˈhuː.ʔa",
+          "definicion": "El nombre personal de Dios, objeto directo de la confianza («confía en él»).",
+          "usoEnElTexto": "Dios es el único soporte legítimo que ofrece el texto.",
+          "fueroStrong": "H3068"
+        },
+        {
+          "palabraOriginal": "לְבָב",
+          "transliteracion": "levav",
+          "transliteracionIPA": "le.ˈʁaːv",
+          "definicion": "«Corazón, entraña»: sede de voluntad, afecto e inteligencia. «Con todo tu corazón».",
+          "usoEnElTexto": "La confianza no es parcial ni calculada: implica la persona entera.",
+          "fueroStrong": "H3824"
+        }
+      ]
+    },
+    "explicacionSencilla": "Pon toda tu confianza en Dios, no en tus propias luces. No te prohíbe pensar, planificar ni usar tu inteligencia: te prohíbe hacer de ti mismo el soporte final. Si tu corazón se apoya completamente en Jehová, Él se encarga del resto y endereza tus caminos.",
+    "relacionados": [
+      { "libroId": "salmo", "capitulo": 37, "versiculo": 5 },
+      { "libroId": "salmo", "capitulo": 147, "versiculo": 10 },
+      { "libroId": "mateo", "capitulo": 6, "versiculo": 33 },
+      { "libroId": "filipenses", "capitulo": 4, "versiculo": 6 },
+      { "libroId": "isaias", "capitulo": 26, "versiculo": 3 }
+    ],
+    "actualizadoEn": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "juan_1_1",
+    "referencia": { "libroId": "juan", "capitulo": 1, "versiculo": 1 },
+    "estudioProfundo": {
+      "contextoHistorico": "Juan escribe probablemente hacia el 90 d. C. en Éfeso, a una comunidad que ya estaba confrontada con maestros que despreciaban la materia y con herejías que negaban la plenitud de Cristo. Su prólogo responde en clave griega al Génesis: «En el principio» (en arché) es un eco deliberado de «bereshit». El evangelista presenta al Verbo como el verdadero Creador y la verdadera Luz, superior a toda cosmogonía y a toda filosofía de su entorno. El término «Logos» era compartido por el pensamiento helenístico, pero Juan lo rebautiza: el Logos no es un principio impersonal, es una Persona que «era con Dios».",
+      "significado": "El versículo articula la doctrina de la Persona de Cristo en tres afirmaciones: (1) «el Verbo era» (ēn, imperfecto: existencia anterior a toda creación); (2) «era con Dios» (pros ton theon: relación de intimidad y distinción personal dentro de la Deidad); (3) «el Verbo era Dios» (theos ēn ho logos: plena deidad). Es el fundamento de todo lo que sigue: este Verbo que crea (v. 3) se encarnará (v. 14).",
+      "aplicacion": "Conocer a Jesús como el Verbo eterno cambia la escala de tu vida: el mismo que sostiene el cosmos se hizo carne y te buscó personalmente. Cuando dudes del valor de tu historia, recuerda que no eres un apéndice del universo: eres alguien a quien el Verbo, «lleno de gracia y de verdad», vino a nombrar y a dar vida."
+    },
+    "idiomaOriginal": {
+      "lenguaje": "griego",
+      "fraseOriginal": "Ἐν ἀρχῇ ἦν ὁ Λόγος, καὶ ὁ Λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ Λόγος.",
+      "transliteracionFrase": "en archē ēn ho Logos, kai ho Logos ēn pros ton theon, kai theos ēn ho Logos.",
+      "palabras": [
+        {
+          "palabraOriginal": "Λόγος",
+          "transliteracion": "Logos",
+          "transliteracionIPA": "ˈlo.ɡos",
+          "definicion": "«Palabra, verbo, razón, discurso». En la tradición griega, principio ordenador del cosmos; en Juan, la Persona de Cristo.",
+          "usoEnElTexto": "Nombra a Cristo como el Verbo: comunicación personal de Dios y fundamento de toda la creación.",
+          "fueroStrong": "G3056"
+        },
+        {
+          "palabraOriginal": "ἦν",
+          "transliteracion": "ēn",
+          "transliteracionIPA": "ɛːn",
+          "definicion": "«Era» (imperfecto de einai): existencia continuada, atemporal. Aparece tres veces.",
+          "usoEnElTexto": "El tiempo no comenzó en el Verbo: Él ya «era» antes del principio. Su existencia es permanente.",
+          "fueroStrong": "G1510"
+        },
+        {
+          "palabraOriginal": "Θεός",
+          "transliteracion": "Theos",
+          "transliteracionIPA": "tʰe.ˈos",
+          "definicion": "«Dios»: la divinidad, la esencia divina. Sin artículo en «theos ēn ho Logos», con predicado de cualidad.",
+          "usoEnElTexto": "Afirma la plena deidad del Verbo: no un dios menor, sino Dios en cuanto tal.",
+          "fueroStrong": "G2316"
+        }
+      ]
+    },
+    "explicacionSencilla": "Antes de que existiera el mundo, ya estaba Jesús —el «Verbo», la Palabra de Dios—. No es una idea abstracta: es una Persona, distinta de Dios Padre pero en relación íntima con Él, y plenamente Dios. Todo lo que existe fue hecho por Él. Este es el punto de partida de Juan para que entiendas quién es Jesús.",
+    "relacionados": [
+      { "libroId": "genesis", "capitulo": 1, "versiculo": 1 },
+      { "libroId": "colosenses", "capitulo": 1, "versiculo": 17 },
+      { "libroId": "hebreos", "capitulo": 1, "versiculo": 2 },
+      { "libroId": "juan", "capitulo": 1, "versiculo": 14 },
+      { "libroId": "1-juan", "capitulo": 1, "versiculo": 1 }
+    ],
+    "actualizadoEn": "2026-10-28T00:00:00.000Z"
+  },
+  {
+    "id": "juan_3_16",
+    "referencia": { "libroId": "juan", "capitulo": 3, "versiculo": 16 },
+    "estudioProfundo": {
+      "contextoHistorico": "El versículo forma parte de la conversación nocturna entre Jesús y Nicodemo, un doctor de la ley y miembro del Sinédrio (Juan 3:1-21). El capítulo 3 es la bisagra del evangelio: de los signos públicos (cap. 2) a la revelación del Hijo (cap. 4-12). En un mundo donde la salvación se medía por el cumplimiento de la ley, Jesús presenta un camino que subvierte la lógica religiosa: la vida eterna no se gana, se recibe por fe en el Hijo dado. Juan 3:16 quedó luego como el «evangelio en miniatura» de los reformadores y misioneros.",
+      "significado": "El versículo condensa el evangelio en cuatro movimientos: (1) el origen —el amor de Dios («de tal manera amó», hōs), no la necesidad humana; (2) el acto —«ha dado a su Hijo unigénito» (monogenēs): entrega total, no adorno; (3) la condición —«todo aquel que cree»: universalidad sin exclusión; (4) el doble resultado —«no se pierda» (apōleetai, negativo de la perdición) y «tenga vida eterna» (zōēn aiōnion). No es una frase bonita: es la fórmula legal de la salvación por gracia mediante la fe.",
+      "aplicacion": "Este versículo no es para citarlo y olvidarlo, es para vivirlo en dos direcciones: hacia adentro, como seguridad («en él cree» es tu parte, y es poca); hacia afuera, como misión («el mundo» incluye a quien tienes delante). Pregúntate hoy: ¿estoy apoyado en la vida eterna prometida aquí, o en mis logros? ¿Y a quién de mi «mundo» le falta oír esta promesa de forma clara?"
+    },
+    "idiomaOriginal": {
+      "lenguaje": "griego",
+      "fraseOriginal": "Οὕτως γὰρ ἠγάπησεν ὁ θεὸς τὸν κόσμον, ὥστε τὸν υἱὸν τὸν μονογενῆ ἔδωκεν, ἵνα πᾶς ὁ πιστεύων εἰς αὐτὸν μὴ ἀπόληται, ἀλλ' ἔχῃ ζωὴν αἰώνιον.",
+      "transliteracionFrase": "houtōs gar ēgapēsen ho theos ton kosmon, hōste ton huion ton monogenē edōken, hina pas ho pisteuōn eis autōn mē apolētai, all' echē zōēn aiōnion.",
+      "palabras": [
+        {
+          "palabraOriginal": "ἀγαπάω",
+          "transliteracion": "agapaō",
+          "transliteracionIPA": "a.ɡa.ˈpa.ɔː",
+          "definicion": "«Amar» (amor voluntario, de entrega; el verbo del amor divino en el NT).",
+          "usoEnElTexto": "El amor aquí no es emoción: es una decisión que da. Dios ama de modo que entrega a su Hijo.",
+          "fueroStrong": "G26"
+        },
+        {
+          "palabraOriginal": "κόσμος",
+          "transliteracion": "kosmos",
+          "transliteracionIPA": "ˈkos.mos",
+          "definicion": "«Mundo»: el orden creado y, en este contexto, la humanidad en su conjunto, incluso enemiga de Dios.",
+          "usoEnElTexto": "Amplía el alcance del amor: no un grupo elegido, sino «el mundo» entero.",
+          "fueroStrong": "G2889"
+        },
+        {
+          "palabraOriginal": "μονογενής",
+          "transliteracion": "monogenēs",
+          "transliteracionIPA": "mo.no.ˈɡe.nɛːs",
+          "definicion": "«Unigénito, único de su género»: único Hijo engendrado del Padre, sin igual.",
+          "usoEnElTexto": "Especifica qué fue lo que Dios dio: no un ángel ni una idea, a su Hijo único.",
+          "fueroStrong": "G3438"
+        },
+        {
+          "palabraOriginal": "πιστεύων",
+          "transliteracion": "pisteuōn",
+          "transliteracionIPA": "pis.ˈteu.ɔːn",
+          "definicion": "«Creer, confiar» (participio presente de pisteuō): confianza activa y continua en Cristo.",
+          "usoEnElTexto": "La condición humana de la promesa: creer «en él» (eis autōn), no solo intelectualmente.",
+          "fueroStrong": "G4100"
+        },
+        {
+          "palabraOriginal": "ζωή",
+          "transliteracion": "zōē",
+          "transliteracionIPA": "ˈzɔː.eː",
+          "definicion": "«Vida» (vida vital, personal y eterna, en contraste con la mera existencia biológica).",
+          "usoEnElTexto": "El resultado positivo de creer: no solo evitar la perdición, sino recibir vida verdadera.",
+          "fueroStrong": "G2222"
+        }
+      ]
+    },
+    "explicacionSencilla": "Dios te amó de un modo tan grande que dio a su Hijo único por ti. Si tú crees en Él —confías en Él de verdad—, no te perderás, sino que tendrás vida eterna. No hay mérito humano en la fórmula: el amor parte de Dios, el Hijo es el precio, la fe es la puerta y la vida eterna es el regalo.",
+    "relacionados": [
+      { "libroId": "romanos", "capitulo": 5, "versiculo": 8 },
+      { "libroId": "romanos", "capitulo": 6, "versiculo": 23 },
+      { "libroId": "1-juan", "capitulo": 4, "versiculo": 9 },
+      { "libroId": "juan", "capitulo": 14, "versiculo": 6 },
+      { "libroId": "efesios", "capitulo": 2, "versiculo": 8 }
+    ],
+    "actualizadoEn": "2026-10-28T00:00:00.000Z"
+  }
+]

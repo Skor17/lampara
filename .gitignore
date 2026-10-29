@@ -1,0 +1,16 @@
+# dependencias
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# native
+ios/
+android/
+
+# varios
+*.log
+.DS_Store
+.env*.local
